@@ -1,4 +1,4 @@
-# Euclid-DB
+# Euclid Primes
 
 A small, resume-able producer/consumer pipeline that generates Euclid numbers (E = primorial + 1), marks probable primes (via Miller–Rabin), and records results in a SQLite database for later inspection and processing. Designed for long-running computations and sharing results (for example via Zenodo).
 
