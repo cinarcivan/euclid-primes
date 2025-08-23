@@ -8,6 +8,9 @@ consumer.py
 """
 import sqlite3, math, random, time, argparse
 from datetime import datetime
+import sys
+
+sys.set_int_max_str_digits(999999999) # Set max string to integer
 
 ###########################
 # Factorization helpers
