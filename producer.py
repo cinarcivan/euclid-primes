@@ -8,6 +8,9 @@ producer.py
 """
 import sqlite3, time, math, random, argparse, json
 from datetime import datetime
+import sys
+
+sys.set_int_max_str_digits(999999999) # Set max string to integer
 
 ###########################
 # Basic number utilities
